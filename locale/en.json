@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DaFeiYu voice",
+    "description": "Local Japanese TTS through DaFeiYu's voice server: synthesize a line and optionally play it. Does not bundle voices, models, or GPT-SoVITS.",
+    "detail": "docs/DETAIL.md"
+  }
+}

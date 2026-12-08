@@ -1,0 +1,7 @@
+- insert:
+    - id: dafeiyu-voice
+      name: dsh-dafeiyu-voice
+      config:
+        ttsUrl: http://127.0.0.1:61988
+        voice: ja-JP-NanamiNeural
+        play: true
